@@ -21,7 +21,7 @@ O repositório é um monorepo com duas partes:
 - Páginas institucionais: Sobre o Projeto, Como Funciona e ONGs Parceiras.
 - Cadastro de voluntário (nome, área de atuação, e-mail e senha), com confirmação de senha e mensagens de erro vindas da API.
 - Cadastro de ONG com validação do CNPJ na BrasilAPI antes de enviar os dados para a API.
-- Telas de login e de recuperação de senha (por enquanto apenas interface, sem integração com a API).
+- Telas de login e de recuperação de senha (por enquanto apenas interface, sem integração com a API). Para testar a recuperação, use o código de exemplo `123456`.
 
 **Back-end (API)**
 
