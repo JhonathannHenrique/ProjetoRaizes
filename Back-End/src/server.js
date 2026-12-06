@@ -6,7 +6,7 @@ const routes = require('./routes');
 const app = express();
 
 app.use(cors({
-    origin: '*',
+    origin: (process.env.CORS_ORIGIN || 'http://localhost:5173').split(','),
     methods: ['GET', 'PUT', 'POST', 'DELETE'],
     allowedHeaders: ['Content-Type', 'Authorization', 'authorization'],
     credentials: true,

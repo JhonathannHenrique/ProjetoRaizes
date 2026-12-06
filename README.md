@@ -67,7 +67,10 @@ npm install
 node src/server.js   # sobe em http://localhost:3001
 ```
 
-Variável de ambiente opcional: `JWT_SECRET` (chave de assinatura dos tokens).
+Variáveis de ambiente opcionais:
+
+- `JWT_SECRET`: chave de assinatura dos tokens.
+- `CORS_ORIGIN`: endereços do front-end que podem chamar a API, separados por vírgula (padrão: `http://localhost:5173`).
 
 ### 3. Front-end
 
