@@ -1,0 +1,8 @@
+{
+  "horusecCliFilesOrPathsToIgnore": [
+    "**/*.md",
+    "**/package-lock.json",
+    "**/node_modules/**",
+    "**/components/ui/**"
+  ]
+}
